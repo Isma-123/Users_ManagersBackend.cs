@@ -1,0 +1,6 @@
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.AssemblyInfoInputs.cache
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.AssemblyInfo.cs
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.csproj.CoreCompileInputs.cache
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.sourcelink.json
+C:\Users\aproc\source\repos\e-CommerceBackend.cs\e-CommerceBackend.cs\obj\Debug\net10.0\e-CommerceBackend.cs.csproj.AssemblyReference.cache
